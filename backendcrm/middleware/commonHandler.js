@@ -14,7 +14,8 @@ exports.sendError = (err, req, res, next) => {
 
   res.status(statusCode).json({
     success: false,
-  message: err.message || ERROR.SERVER.INTERNAL_ERROR
+  message: err.message || ERROR.SERVER.INTERNAL_ERROR.message,
+//   status:ERROR.SERVER.INTERNAL_ERROR.status
   });
 };
 
